@@ -132,12 +132,20 @@ Create:
  createdEdgeInterfaces := api.GetResponse()
 ```
 
-Read: Get and edgeinterface.EdgeInterface object back
+Read: Get a single edgeinterface.EdgeInterface object back
 ```
-api := edgeinterface.NewGet((edgeid, index)
+api := edgeinterface.NewGet(edgeid, index)
 nsxclient.Do(api)
 edge := api.GetResponse()
 ```
+
+Read: Get all edge interfaces back
+```
+api := edgeinterface.NewGetAll(edgeid)
+nsxclient.Do(api)
+edges := api.GetResponse()
+```
+
 
 Update:
 ```
